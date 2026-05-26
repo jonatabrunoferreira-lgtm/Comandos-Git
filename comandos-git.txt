@@ -1,0 +1,4 @@
+git init = Comando para iniciar um repositório no git e colocalo na area de rastreio.
+git add = Adiciona os arquivos ao “staging area”, que é onde você prepara os arquivos para serem “commitados” ou salvos.
+git status = Visualizar o estado em que os arquivos do projeto estão.
+git commit -m "" = Fas um commit é um snapshot de suas alterações e salvas as alterações feitas.
